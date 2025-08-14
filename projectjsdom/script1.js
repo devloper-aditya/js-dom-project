@@ -1,13 +1,14 @@
 
-let addfriend=document.querySelector('#add');
+let btn=document.querySelector('#add');
 let isstatus =document.querySelector('h5');
 let check =0
 
-addfriend.addEventListener("click",function(){
+btn.addEventListener("click",function(){
     if(check == 0)
         {
         isstatus.innerHTML="friends";
         isstatus.style.color="green";
+        btn.innerHTML="Remove friends";
        check= 1
     }
 
@@ -15,6 +16,7 @@ addfriend.addEventListener("click",function(){
         {
         isstatus.innerHTML="unfriend";
         isstatus.style.color="red";
+        btn.innerHTML="Add friends";
         check = 0
     }
     
